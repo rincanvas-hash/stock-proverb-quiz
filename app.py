@@ -111,7 +111,7 @@ def image_block(path, css_class):
 
 
 def show_home():
-    st.markdown('<h1 class="main-title">20問で学ぶ 株の格言クイズ</h1>', unsafe_allow_html=True)
+    st.markdown('<h1 class="main-title">20問で学ぶ<br>株の格言クイズ</h1>', unsafe_allow_html=True)
     st.markdown('<p class="subtitle">昔から伝わる相場の知恵、あなたはいくつ知っている？</p>', unsafe_allow_html=True)
     image_block("proverb_quiz_home.png", "home-image")
     if st.button("格言クイズをはじめる", use_container_width=True):
